@@ -50,7 +50,12 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 
 ## GitHub activity
 
-[![GitHub activity summary for shamanth-25](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shamanth-25&theme=github_dark)](https://github.com/shamanth-25?tab=repositories)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shamanth-25&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shamanth-25&amp;theme=default" alt="GitHub statistics for shamanth-25" width="340" height="200">
+</picture>
+
+[Browse my GitHub repositories](https://github.com/shamanth-25?tab=repositories)
 
 ## Credentials
 
