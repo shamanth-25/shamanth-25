@@ -81,6 +81,10 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 - [Customer Shopping Behavior](https://github.com/shamanth-25/Customer-Shopping-Behavior) uses Python, PostgreSQL, and Power BI for analysis and reporting.
 - [Weather Dashboard](https://github.com/shamanth-25/Weather_Docker) packages a Flask app with Docker.
 
+## Open Source Contributions
+
+- [TravelSathi #1 — Complete TravelSathi Integration](https://github.com/shamanth-25/TravelSathi/pull/1) — Integrated the Streamlit travel planner with English, Hindi, and Telugu localization. The PR also connected the planner to a city knowledge base using FAISS and Sentence Transformers, with TF-IDF as a fallback.
+
 ## GitHub activity
 
 <picture>
