@@ -2,7 +2,7 @@
 
 # Venigalla Shamanth Chowdary
 
-**Java & React Development · Applied AI**
+**Java & React Development · Data Analytics · Applied AI**
 
 Final-year CSE (Data Science) student at RGMCET
 
@@ -14,7 +14,7 @@ Final-year CSE (Data Science) student at RGMCET
 
 ## About me
 
-I build web applications with **Java, Spring Boot, and React**. I’m interested in how APIs, databases, and frontends fit together, and I also work on Telugu speech recognition.
+I build web applications with **Java, Spring Boot, and React**. My repositories also cover Python and SQL analytics, Telugu speech recognition, and retrieval-augmented generation.
 
 At **Viswam AI**, I prepared Telugu recordings and transcripts for automatic speech recognition and contributed to a question-answering system over Telugu books. I’ve also served as **Vice Chair of the IEEE Information Theory Society** at the RGMCET Student Branch.
 
@@ -24,7 +24,7 @@ At **Viswam AI**, I prepared Telugu recordings and transcripts for automatic spe
 
 My team built a route planner that compares candidate routes using nearby streetlights, hospitals, and police stations mapped in OpenStreetMap.
 
-`React` · `Leaflet` · `FastAPI` · `OpenStreetMap`
+`React` · `Vite` · `Tailwind CSS` · `Leaflet` · `FastAPI` · `GeoPandas` · `OpenStreetMap`
 
 [Read the project write-up](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
 
@@ -34,7 +34,7 @@ I prepared Telugu recordings and transcripts, fine-tuned the Gonthuka speech rec
 
 `Python` · `Wav2Vec2` · `Hugging Face`
 
-### PharmaResQ
+### [PharmaResQ](https://github.com/shamanth-25/PharmaResQ-SAP)
 
 My SAP HackFest team built a prototype that flags temperature excursions in medicine shipments, checks recovery options, and sends a proposed action for human review.
 
@@ -44,9 +44,17 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 
 ![Java, Spring, React, JavaScript, Python, FastAPI, PostgreSQL, Docker and Git](https://skillicons.dev/icons?i=java,spring,react,js,python,fastapi,postgres,docker,git&perline=5)
 
-- **Web development** — Java, Spring Boot, React, JavaScript, REST APIs
-- **Data and backend** — Python, FastAPI, PostgreSQL, MariaDB, SQLite
-- **Applied AI** — Speech recognition, Wav2Vec2, retrieval-augmented generation
+| Area | Technologies used in my repositories |
+| --- | --- |
+| Frontend | JavaScript, TypeScript, React, Vite, Tailwind CSS, Leaflet |
+| Backend | Java 21, Spring Boot, Spring Security, Spring Data JPA, Python, FastAPI, Flask, Node.js, Express, SAP CAP |
+| Databases and analytics | SQL, PostgreSQL, MariaDB, SQLite, pandas, Jupyter, Power BI |
+| AI and geospatial | Hugging Face, Wav2Vec2, LangChain, Sentence Transformers, ChromaDB, GeoPandas, Shapely |
+| Build and deployment | Maven, Docker, Git, GitHub Pages |
+
+- [Telugu RAG](https://github.com/shamanth-25/telugu_rag) uses FastAPI, LangChain, Sentence Transformers, and ChromaDB.
+- [Customer Shopping Behavior](https://github.com/shamanth-25/Customer-Shopping-Behavior) uses Python, PostgreSQL, and Power BI for analysis and reporting.
+- [Weather Dashboard](https://github.com/shamanth-25/Weather_Docker) packages a Flask app with Docker.
 
 ## GitHub activity
 
