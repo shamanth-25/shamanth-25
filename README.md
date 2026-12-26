@@ -34,7 +34,7 @@ My team built a route planner that compares candidate routes using nearby street
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-24634D?style=flat-square)](https://safepath-frontend-1szu.onrender.com) [![Project write-up](https://img.shields.io/badge/Project%20write-up-354C60?style=flat-square)](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
 
-![SafePath route comparison showing Option A and Option B between Madhapur and Gachibowli](./assets/safepath-two-routes.jpg)
+<a href="./assets/safepath-two-routes.jpg"><img src="./assets/safepath-two-routes.jpg" alt="SafePath route comparison showing Option A and Option B between Madhapur and Gachibowli" width="600"></a>
 
 *Live demo: Madhapur to Gachibowli, with two route options and their safety scores.*
 
