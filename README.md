@@ -77,5 +77,6 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 
 ## Credentials
 
+- [Automation Developer Associate](https://credentials.uipath.com/270087c0-4288-4615-91d9-75bc915da5be) — UiPath, January 2026
 - Snowflake University Platform Skills Badge
 - Juniper Networking Cloud, AICTE Eduskills Cohort 16
