@@ -18,7 +18,6 @@
 - 📅 **Starting January 2027:** Big Data and Data Science internship at LPDG + RGMCET Innovation Hub
 
 - **Viswam AI · Intern** — Prepared Telugu speech recordings and transcripts for automatic speech recognition and contributed to a question-answering system over Telugu books.
-- **IEEE Information Theory Society · Vice Chair** — RGMCET Student Branch.
 
 ---
 
