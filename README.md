@@ -1,29 +1,26 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/182424826?v=4" width="112" height="112" alt="Venigalla Shamanth Chowdary" />
+
 # Venigalla Shamanth Chowdary
 
-**Java & React Development · Data Analytics · Applied AI**
+**Java & Spring Boot · React · Data Science**
 
-Final-year CSE (Data Science) student at RGMCET
+Final-year CSE (Data Science) student at RGMCET, Nandyal
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-224A39?style=for-the-badge)](https://shamanth-25.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shamanthchowdary/)
-[![Dev Journal](https://img.shields.io/badge/Dev_Journal-35463D?style=for-the-badge)](https://shamanth-25.github.io/blog/)
+[![Dev Journal](https://img.shields.io/badge/Dev_Journal-354C60?style=for-the-badge)](https://shamanth-25.github.io/blog/)
+
+[Projects](#selected-projects) · [Tech stack](#engineering-toolkit) · [Contributions](#open-source-contributions) · [Credentials](#credentials)
 
 </div>
 
-## About me
+> **Starting January 2027** · Big Data and Data Science Intern at LPDG + RGMCET Innovation Hub
 
-I build web applications with **Java, Spring Boot, and React**. My repositories also cover Python and SQL analytics, Telugu speech recognition, and retrieval-augmented generation.
+I build web applications with Java, Spring Boot, and React. I also work with Python and SQL for data analysis and have fine-tuned a Telugu speech recognition model.
 
-At **Viswam AI**, I prepared Telugu recordings and transcripts for automatic speech recognition and contributed to a question-answering system over Telugu books. I’ve also served as **Vice Chair of the IEEE Information Theory Society** at the RGMCET Student Branch.
-
-## Upcoming internship
-
-**Big Data and Data Science Intern · LPDG + RGMCET Innovation Hub**  
-Selected for the internship starting **January 2027**.
-
-## Featured projects
+## Selected projects
 
 ### [SafePath Hyderabad](https://github.com/shamanth-25/Safe_Route)
 
@@ -33,7 +30,7 @@ My team built a route planner that compares candidate routes using nearby street
 
 **My contribution:** Helped deploy the React frontend on Render and maintained Python formatting and CI checks for the backend.
 
-[Live demo](https://safepath-frontend-1szu.onrender.com) · [Project write-up](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
+[![Live demo](https://img.shields.io/badge/Live%20demo-24634D?style=flat-square)](https://safepath-frontend-1szu.onrender.com) [![Project write-up](https://img.shields.io/badge/Project%20write-up-354C60?style=flat-square)](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
 
 ### [Telugu ASR](https://huggingface.co/ShamanthChowdary/Swecha_Gonthuka_ASR_Finetuned)
 
@@ -43,7 +40,7 @@ A Telugu automatic speech recognition project based on Gonthuka.
 
 `Python` · `Wav2Vec2` · `Hugging Face`
 
-[View the published model](https://huggingface.co/ShamanthChowdary/Swecha_Gonthuka_ASR_Finetuned)
+[![Published model](https://img.shields.io/badge/Published%20model-24634D?style=flat-square)](https://huggingface.co/ShamanthChowdary/Swecha_Gonthuka_ASR_Finetuned)
 
 ### [PharmaResQ](https://github.com/shamanth-25/PharmaResQ-SAP)
 
@@ -53,17 +50,26 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 
 `SAP CAP` · `Node.js` · `SQLite`
 
-[Local setup instructions](https://github.com/shamanth-25/PharmaResQ-SAP/blob/HEAD/readme.md)
+[![Local setup](https://img.shields.io/badge/Local%20setup-354C60?style=flat-square)](https://github.com/shamanth-25/PharmaResQ-SAP/blob/HEAD/readme.md)
+
+## Open Source Contributions
+
+- [TravelSathi #1 — Complete TravelSathi Integration](https://github.com/shamanth-25/TravelSathi/pull/1) — Integrated the Streamlit travel planner with English, Hindi, and Telugu localization. The PR also connected the planner to a city knowledge base using FAISS and Sentence Transformers, with TF-IDF as a fallback.
+
+## Experience and leadership
+
+- **Viswam AI · Intern** — Prepared Telugu speech recordings and transcripts for automatic speech recognition and contributed to a question-answering system over Telugu books.
+- **IEEE Information Theory Society · Vice Chair** — RGMCET Student Branch.
 
 ## Engineering toolkit
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-205D78?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-205D78?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-205D78?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-205D78?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-205D78?style=flat-square&logo=typescript&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-205D78?style=flat-square&logo=leaflet&logoColor=white)
 
 ### Backend
 
 ![Java 21](https://img.shields.io/badge/Java%2021-305F4C?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-305F4C?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-305F4C?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-305F4C?style=flat-square) ![Python](https://img.shields.io/badge/Python-305F4C?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-305F4C?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-305F4C?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-305F4C?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-305F4C?style=flat-square&logo=express&logoColor=white) ![SAP CAP](https://img.shields.io/badge/SAP%20CAP-305F4C?style=flat-square)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-205D78?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-205D78?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-205D78?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-205D78?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-205D78?style=flat-square&logo=typescript&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-205D78?style=flat-square&logo=leaflet&logoColor=white)
 
 ### Databases and analytics
 
@@ -81,9 +87,11 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 - [Customer Shopping Behavior](https://github.com/shamanth-25/Customer-Shopping-Behavior) uses Python, PostgreSQL, and Power BI for analysis and reporting.
 - [Weather Dashboard](https://github.com/shamanth-25/Weather_Docker) packages a Flask app with Docker.
 
-## Open Source Contributions
+## Credentials
 
-- [TravelSathi #1 — Complete TravelSathi Integration](https://github.com/shamanth-25/TravelSathi/pull/1) — Integrated the Streamlit travel planner with English, Hindi, and Telugu localization. The PR also connected the planner to a city knowledge base using FAISS and Sentence Transformers, with TF-IDF as a fallback.
+- [Automation Developer Associate](https://credentials.uipath.com/270087c0-4288-4615-91d9-75bc915da5be) — UiPath, January 2026
+- Snowflake University Platform Skills Badge
+- Juniper Networking Cloud, AICTE Eduskills Cohort 16
 
 ## GitHub activity
 
@@ -93,9 +101,3 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 </picture>
 
 [Browse my GitHub repositories](https://github.com/shamanth-25?tab=repositories)
-
-## Credentials
-
-- [Automation Developer Associate](https://credentials.uipath.com/270087c0-4288-4615-91d9-75bc915da5be) — UiPath, January 2026
-- Snowflake University Platform Skills Badge
-- Juniper Networking Cloud, AICTE Eduskills Cohort 16
