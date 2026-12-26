@@ -42,15 +42,25 @@ My SAP HackFest team built a prototype that flags temperature excursions in medi
 
 ## Engineering toolkit
 
-![Java, Spring, React, JavaScript, Python, FastAPI, PostgreSQL, Docker and Git](https://skillicons.dev/icons?i=java,spring,react,js,python,fastapi,postgres,docker,git&perline=5)
+### Frontend
 
-| Area | Technologies used in my repositories |
-| --- | --- |
-| Frontend | JavaScript, TypeScript, React, Vite, Tailwind CSS, Leaflet |
-| Backend | Java 21, Spring Boot, Spring Security, Spring Data JPA, Python, FastAPI, Flask, Node.js, Express, SAP CAP |
-| Databases and analytics | SQL, PostgreSQL, MariaDB, SQLite, pandas, Jupyter, Power BI |
-| AI and geospatial | Hugging Face, Wav2Vec2, LangChain, Sentence Transformers, ChromaDB, GeoPandas, Shapely |
-| Build and deployment | Maven, Docker, Git, GitHub Pages |
+![React](https://img.shields.io/badge/React-205D78?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-205D78?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-205D78?style=flat-square&logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-205D78?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-205D78?style=flat-square&logo=typescript&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-205D78?style=flat-square&logo=leaflet&logoColor=white)
+
+### Backend
+
+![Java 21](https://img.shields.io/badge/Java%2021-305F4C?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-305F4C?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-305F4C?style=flat-square&logo=springsecurity&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-305F4C?style=flat-square) ![Python](https://img.shields.io/badge/Python-305F4C?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-305F4C?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-305F4C?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-305F4C?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-305F4C?style=flat-square&logo=express&logoColor=white) ![SAP CAP](https://img.shields.io/badge/SAP%20CAP-305F4C?style=flat-square)
+
+### Databases and analytics
+
+![SQL](https://img.shields.io/badge/SQL-365687?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-365687?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-365687?style=flat-square&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-365687?style=flat-square&logo=sqlite&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-365687?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-365687?style=flat-square&logo=jupyter&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-365687?style=flat-square)
+
+### AI and geospatial
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-664779?style=flat-square&logo=huggingface&logoColor=white) ![Wav2Vec2](https://img.shields.io/badge/Wav2Vec2-664779?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-664779?style=flat-square&logo=langchain&logoColor=white) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-664779?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-664779?style=flat-square) ![GeoPandas](https://img.shields.io/badge/GeoPandas-664779?style=flat-square) ![Shapely](https://img.shields.io/badge/Shapely-664779?style=flat-square)
+
+### Build and deployment
+
+![Maven](https://img.shields.io/badge/Maven-5C503D?style=flat-square&logo=apachemaven&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-5C503D?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-5C503D?style=flat-square&logo=git&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-5C503D?style=flat-square&logo=githubpages&logoColor=white)
 
 - [Telugu RAG](https://github.com/shamanth-25/telugu_rag) uses FastAPI, LangChain, Sentence Transformers, and ChromaDB.
 - [Customer Shopping Behavior](https://github.com/shamanth-25/Customer-Shopping-Behavior) uses Python, PostgreSQL, and Power BI for analysis and reporting.
