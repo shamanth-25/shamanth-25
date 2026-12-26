@@ -18,6 +18,11 @@ I build web applications with **Java, Spring Boot, and React**. My repositories 
 
 At **Viswam AI**, I prepared Telugu recordings and transcripts for automatic speech recognition and contributed to a question-answering system over Telugu books. I’ve also served as **Vice Chair of the IEEE Information Theory Society** at the RGMCET Student Branch.
 
+## Upcoming internship
+
+**Big Data and Data Science Intern · LPDG + RGMCET Innovation Hub**  
+Selected for the internship starting **January 2027**.
+
 ## Featured projects
 
 ### [SafePath Hyderabad](https://github.com/shamanth-25/Safe_Route)
@@ -26,19 +31,29 @@ My team built a route planner that compares candidate routes using nearby street
 
 `React` · `Vite` · `Tailwind CSS` · `Leaflet` · `FastAPI` · `GeoPandas` · `OpenStreetMap`
 
-[Read the project write-up](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
+**My contribution:** Helped deploy the React frontend on Render and maintained Python formatting and CI checks for the backend.
+
+[Live demo](https://safepath-frontend-1szu.onrender.com) · [Project write-up](https://shamanth-25.github.io/blog/2026/12/23/building-safepath-hyderabad/)
 
 ### [Telugu ASR](https://huggingface.co/ShamanthChowdary/Swecha_Gonthuka_ASR_Finetuned)
 
-I prepared Telugu recordings and transcripts, fine-tuned the Gonthuka speech recognition model, and used word error rate to evaluate its transcriptions.
+A Telugu automatic speech recognition project based on Gonthuka.
+
+**My contribution:** Prepared pairs of audio recordings and Telugu transcripts, fine-tuned the Gonthuka model, and evaluated transcription quality using word error rate.
 
 `Python` · `Wav2Vec2` · `Hugging Face`
+
+[View the published model](https://huggingface.co/ShamanthChowdary/Swecha_Gonthuka_ASR_Finetuned)
 
 ### [PharmaResQ](https://github.com/shamanth-25/PharmaResQ-SAP)
 
 My SAP HackFest team built a prototype that flags temperature excursions in medicine shipments, checks recovery options, and sends a proposed action for human review.
 
+**My contribution:** Helped build the SAP CAP prototype, including the data models for shipments, telemetry, and recovery requests and the service that exposes them.
+
 `SAP CAP` · `Node.js` · `SQLite`
+
+[Local setup instructions](https://github.com/shamanth-25/PharmaResQ-SAP/blob/HEAD/readme.md)
 
 ## Engineering toolkit
 
